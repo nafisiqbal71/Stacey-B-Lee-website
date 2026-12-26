@@ -1,0 +1,241 @@
+{
+  "id": "2136",
+  "title": "CiteLine",
+  "slug": "citeline",
+  "content": "<figure><img width=\"80\" height=\"80\" src=\"https://staceyblee.com/wp-content/uploads/2026/02/CiteLine-logo.png\" alt=\"\" /></figure><h3>CiteLine</h3>\t\t<p><a href=\"https://insights.citeline.com/hbw-insight/wellness/policy-and-regulation/compliance/deleting-self-affirmed-gras-option-could-stretch-fdas-already-thin-food-safety-resources-K532DJ4IUNENRL6MZ7GMG5AJ3A/\" target=\"_blank\" rel=\"noopener\"><strong>Deleting Self-Affirmed GRAS Option Could Stretch FDA’s Already Thin Food Safety</strong></a>, CiteLine (April 15, 2025).</p>",
+  "parent": "0",
+  "type": "elementor_library",
+  "_elementor_template_type": "popup",
+  "_elementor_page_settings": "a:13:{s:5:\"width\";a:3:{s:4:\"unit\";s:2:\"px\";s:4:\"size\";i:940;s:5:\"sizes\";a:0:{}}s:21:\"background_background\";s:7:\"classic\";s:16:\"background_color\";s:7:\"#F5F5F5\";s:13:\"border_border\";s:5:\"solid\";s:12:\"border_width\";a:6:{s:4:\"unit\";s:2:\"px\";s:3:\"top\";s:1:\"2\";s:5:\"right\";s:1:\"2\";s:6:\"bottom\";s:1:\"2\";s:4:\"left\";s:1:\"2\";s:8:\"isLinked\";b:1;}s:12:\"border_color\";s:9:\"#1D376B33\";s:13:\"border_radius\";a:6:{s:4:\"unit\";s:2:\"px\";s:3:\"top\";s:2:\"48\";s:5:\"right\";s:2:\"48\";s:6:\"bottom\";s:2:\"48\";s:4:\"left\";s:2:\"48\";s:8:\"isLinked\";b:1;}s:24:\"overlay_background_color\";s:9:\"#FFFDFD00\";s:6:\"margin\";a:6:{s:4:\"unit\";s:2:\"px\";s:3:\"top\";s:1:\"0\";s:5:\"right\";s:1:\"0\";s:6:\"bottom\";s:1:\"0\";s:4:\"left\";s:1:\"0\";s:8:\"isLinked\";b:0;}s:7:\"padding\";a:6:{s:4:\"unit\";s:2:\"px\";s:3:\"top\";s:2:\"30\";s:5:\"right\";s:2:\"30\";s:6:\"bottom\";s:2:\"30\";s:4:\"left\";s:2:\"30\";s:8:\"isLinked\";b:1;}s:19:\"margin_tablet_extra\";a:6:{s:4:\"unit\";s:2:\"px\";s:3:\"top\";s:1:\"0\";s:5:\"right\";s:2:\"20\";s:6:\"bottom\";s:1:\"0\";s:4:\"left\";s:2:\"20\";s:8:\"isLinked\";b:0;}s:13:\"margin_tablet\";a:6:{s:4:\"unit\";s:2:\"px\";s:3:\"top\";s:1:\"0\";s:5:\"right\";s:2:\"40\";s:6:\"bottom\";s:1:\"0\";s:4:\"left\";s:2:\"40\";s:8:\"isLinked\";b:0;}s:11:\"__globals__\";a:1:{s:18:\"close_button_color\";s:25:\"globals/colors?id=primary\";}}",
+  "_elementor_data": [
+    {
+      "id": "1528460e",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": 0,
+          "bottom": "0",
+          "left": 0,
+          "isLinked": false
+        },
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "30887c61",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null,
+            "margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "3ca9265c",
+              "elType": "widget",
+              "settings": {
+                "image": {
+                  "url": "https://staceyblee.com/wp-content/uploads/2026/02/CiteLine-logo.png",
+                  "id": 1984,
+                  "size": "",
+                  "alt": "",
+                  "source": "library"
+                },
+                "title_text": "CiteLine",
+                "description_text": "",
+                "position": "left",
+                "content_vertical_alignment": "middle",
+                "image_space": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "title_bottom_space": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "image_size": {
+                  "unit": "px",
+                  "size": 60,
+                  "sizes": []
+                },
+                "image_size_widescreen": {
+                  "unit": "%",
+                  "size": "",
+                  "sizes": []
+                },
+                "image_size_laptop": {
+                  "unit": "%",
+                  "size": "",
+                  "sizes": []
+                },
+                "image_size_tablet_extra": {
+                  "unit": "%",
+                  "size": "",
+                  "sizes": []
+                },
+                "image_size_tablet": {
+                  "unit": "px",
+                  "size": "",
+                  "sizes": []
+                },
+                "image_height_widescreen": {
+                  "unit": "%",
+                  "size": "",
+                  "sizes": []
+                },
+                "image_height_laptop": {
+                  "unit": "%",
+                  "size": "",
+                  "sizes": []
+                },
+                "image_height_tablet_extra": {
+                  "unit": "%",
+                  "size": "",
+                  "sizes": []
+                },
+                "image_height_tablet": {
+                  "unit": "%",
+                  "size": "",
+                  "sizes": []
+                },
+                "image_height_mobile": {
+                  "unit": "%",
+                  "size": "",
+                  "sizes": []
+                },
+                "image_object_fit": "cover",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "_padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "_element_width": "inherit",
+                "_element_custom_width": {
+                  "unit": "px",
+                  "size": 300,
+                  "sizes": []
+                },
+                "_element_vertical_align": "center",
+                "custom_css": "\nselector .elementor-image-box-wrapper {\n        gap: 14px;\n}\n\n@media (min-width: 767px) {\nselector {\n    height: 60px;\n}\n\nselector .elementor-image-box-content {\n    align-content: center;\n}\n\n    selector .elementor-image-box-img img {\n    max-width: 60px !important;\n}\n}\n\n@media (max-width: 767px) {\n    se\n}\n\nselector h2 {\n    margin-block-start: 0;\n}\n\nselector {\n    margin-bottom: 0 !important;\n}\n\n@media (max-width: 767px) {\n    selector .elementor-image-box-wrapper {\n    display: flex !important;\n    justify-content: start;\n    align-content: certer;\n    text-align: left;\n    }\n}\n\n/* \nselector h3:hover {\n    text-decoration: underline;\n    text-underline-position: under;\n}\n\nselector h3:hover::after {\n    content: url(\"https://staceyblee.com/wp-content/uploads/2026/02/arrow-up-right-from-square.svg\");\n    display: inline-block;\n    margin-left: 9.33px; /* spacing between text and image */\n    vertical-align: middle;\n}\n*/\n\n\n \n \n \n \n \n \n\n\n",
+                "__globals__": {
+                  "title_typography_typography": "globals/typography?id=secondary",
+                  "title_stroke_stroke_color": "globals/colors?id=primary"
+                },
+                "position_mobile": "left",
+                "title_stroke_text_stroke_type": "yes",
+                "_element_custom_width_mobile": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                },
+                "_element_vertical_align_mobile": "center",
+                "_border_width": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "1",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "_border_color": "#1B365D4D"
+              },
+              "elements": [],
+              "widgetType": "image-box"
+            },
+            {
+              "id": "20362f8c",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p><span style=\"text-decoration: underline;\"><a href=\"https://insights.citeline.com/hbw-insight/wellness/policy-and-regulation/compliance/deleting-self-affirmed-gras-option-could-stretch-fdas-already-thin-food-safety-resources-K532DJ4IUNENRL6MZ7GMG5AJ3A/\" target=\"_blank\" rel=\"noopener\"><strong>Deleting Self-Affirmed GRAS Option Could Stretch FDA’s Already Thin Food Safety</strong></a>,</span> CiteLine (April 15, 2025).</p>",
+                "paragraph_spacing": {
+                  "unit": "px",
+                  "size": 0,
+                  "sizes": []
+                },
+                "_margin": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "_padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "_padding_mobile": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "_border_border": "solid",
+                "_border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "_border_color": "#1B365D4D",
+                "__globals__": {
+                  "link_color": "globals/colors?id=primary"
+                }
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ]
+}

@@ -1,0 +1,878 @@
+{
+  "id": "642",
+  "title": "What is Negotiaqtion Home",
+  "slug": "what-is-negotiaqtion-home",
+  "content": "<h2>Every Day in Healthcare is a Negotiation</h2>\t\t<p>Whether you're leading a care team, preparing for a budget meeting, or navigating cross-functional change, every critical moment in healthcare is a negotiation in disguise.<br />But traditional negotiation tools weren't built for healthcare. That's why Stacey created the HEAR™ Approach—a framework trusted by over 2,000 professionals and 125+ organizations.</p><p>01</p>\t\t\t\t\t\t\t\t\t\t\t\t\t<img width=\"313\" height=\"4\" src=\"https://staceyblee.com/wp-content/uploads/2025/08/home-devider.svg\" alt=\"\" />\t\t\t\t\t\t\t\t\t\t\t\t\t<p>02</p>\t\t\t<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"313\" height=\"4\" viewBox=\"0 0 313 4\" fill=\"none\">n  <path d=\"M0.5 2C14.5 2 214.667 2 313 2\" stroke=\"url(#paint0_linear_163_2983)\" stroke-width=\"4\"/>n  <defs>n    <linearGradient id=\"paint0_linear_163_2983\" x1=\"0.5\" y1=\"2.5\" x2=\"313\" y2=\"2.5\" gradientUnits=\"userSpaceOnUse\">n      <stop stop-color=\"#8E2E92\" stop-opacity=\"0\"/>n      <stop offset=\"1\" stop-color=\"#1A466E\"/>n    </linearGradient>n  </defs>n</svg>\t\t<p>03</p><p>Reframe negotiation as a professional competency essential to effective healthcare</p><p>Use the HEAR™ Framework to turn tension into trust—even in high-stakes settings</p><p>Equip healthcare professionals to advocate strategically, collaborate across disciplines, and lead through complexity</p>\t\t\t\t\t\t\t\t<a href=\"#\">n\t\t\t\t\t\t\t\t\tLearn More About HEAR™n\t\t\t\t\t</a>",
+  "parent": "0",
+  "type": "elementor_library",
+  "_elementor_template_type": "section",
+  "_elementor_page_settings": "a:1:{s:10:\"hide_title\";s:3:\"yes\";}",
+  "_elementor_data": [
+    {
+      "id": "524acfec",
+      "elType": "section",
+      "settings": {
+        "content_width": {
+          "unit": "px",
+          "size": 1240,
+          "sizes": []
+        },
+        "background_background": "classic",
+        "background_color": "#F5F5F5",
+        "border_radius": {
+          "unit": "px",
+          "top": "48",
+          "right": "48",
+          "bottom": "48",
+          "left": "48",
+          "isLinked": true
+        },
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": 0,
+          "bottom": "0",
+          "left": 0,
+          "isLinked": false
+        },
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "0",
+          "bottom": "76",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "321c955c",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null,
+            "margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "2bb81be6",
+              "elType": "section",
+              "settings": {
+                "layout": "full_width",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": 0,
+                  "bottom": "0",
+                  "left": 0,
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "1d54f31e",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 100,
+                    "_inline_size": null,
+                    "align": "center",
+                    "space_between_widgets": 30,
+                    "margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "5e19021",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Every Day in Healthcare is a Negotiation",
+                        "align": "center",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Instrument Serif",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 60,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "px",
+                          "size": 60,
+                          "sizes": []
+                        },
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": -3,
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "41d030e8",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Whether you're leading a care team, preparing for a budget meeting, or navigating cross-functional change, every critical moment in healthcare is a negotiation in disguise.<br />But traditional negotiation tools weren't built for healthcare. That's why Stacey created the HEAR™ Approach—a framework trusted by over 2,000 professionals and 125+ organizations.</p>",
+                        "align": "center",
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "_padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "_element_custom_width": {
+                          "unit": "px",
+                          "size": 900,
+                          "sizes": []
+                        },
+                        "custom_css": "selector {\n    width: 900px;\n}\nselector {\n    display: flex;\n    justify-content: center;\n}",
+                        "__globals__": {
+                          "text_color": "globals/colors?id=primary"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "38227853",
+              "elType": "section",
+              "settings": {
+                "content_width": {
+                  "unit": "px",
+                  "size": 910,
+                  "sizes": []
+                },
+                "custom_height_inner": {
+                  "unit": "px",
+                  "size": 73,
+                  "sizes": []
+                },
+                "content_position": "middle",
+                "structure": "50",
+                "margin": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": 0,
+                  "bottom": "0",
+                  "left": 0,
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "53ca0087",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 20,
+                    "_inline_size": null,
+                    "content_position": "center",
+                    "align": "center",
+                    "space_between_widgets": 300,
+                    "background_background": "classic",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "100",
+                      "right": "100",
+                      "bottom": "100",
+                      "left": "100",
+                      "isLinked": true
+                    },
+                    "margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "custom_css": "selector {\n    height: 73px;\n    width: 73px;\n}",
+                    "__globals__": {
+                      "background_color": "globals/colors?id=primary"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "37f046db",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>01</p>",
+                        "align": "center",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Instrument Serif",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 35,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "px",
+                          "size": 38.5,
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "15",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "_padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "_element_vertical_align": "center",
+                        "__globals__": {
+                          "text_color": "globals/colors?id=4ffd116"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "5bca3f19",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 20,
+                    "_inline_size": null,
+                    "margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "20.5",
+                      "isLinked": false
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "custom_css": "selector {\n    width: 333px;\n}"
+                  },
+                  "elements": [
+                    {
+                      "id": "4bb4fe2c",
+                      "elType": "widget",
+                      "settings": {
+                        "image": {
+                          "url": "https://staceyblee.com/wp-content/uploads/2025/08/home-devider.svg",
+                          "id": 115,
+                          "size": "",
+                          "alt": "",
+                          "source": "library"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "image"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "47f27c31",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 20,
+                    "_inline_size": null,
+                    "content_position": "center",
+                    "align": "center",
+                    "space_between_widgets": 300,
+                    "background_background": "classic",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "100",
+                      "right": "100",
+                      "bottom": "100",
+                      "left": "100",
+                      "isLinked": true
+                    },
+                    "margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "14",
+                      "isLinked": false
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "custom_css": "selector {\n    height: 73px;\n    width: 87px;\n}",
+                    "__globals__": {
+                      "background_color": "globals/colors?id=primary"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "dd94899",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>02</p>",
+                        "align": "center",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Instrument Serif",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 35,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "px",
+                          "size": 38.5,
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "15",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "_padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "_element_vertical_align": "center",
+                        "__globals__": {
+                          "text_color": "globals/colors?id=4ffd116"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "680913cc",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 20,
+                    "_inline_size": null,
+                    "margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "9",
+                      "isLinked": false
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "custom_css": "selector {\n    width: 321.5px;\n}"
+                  },
+                  "elements": [
+                    {
+                      "id": "3aa17266",
+                      "elType": "widget",
+                      "settings": {
+                        "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"313\" height=\"4\" viewBox=\"0 0 313 4\" fill=\"none\">\r\n  <path d=\"M0.5 2C14.5 2 214.667 2 313 2\" stroke=\"url(#paint0_linear_163_2983)\" stroke-width=\"4\"/>\r\n  <defs>\r\n    <linearGradient id=\"paint0_linear_163_2983\" x1=\"0.5\" y1=\"2.5\" x2=\"313\" y2=\"2.5\" gradientUnits=\"userSpaceOnUse\">\r\n      <stop stop-color=\"#8E2E92\" stop-opacity=\"0\"/>\r\n      <stop offset=\"1\" stop-color=\"#1A466E\"/>\r\n    </linearGradient>\r\n  </defs>\r\n</svg>",
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "_padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "_element_width": "auto",
+                        "_element_vertical_align": "center"
+                      },
+                      "elements": [],
+                      "widgetType": "html"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "55eca884",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 20,
+                    "_inline_size": null,
+                    "content_position": "center",
+                    "align": "center",
+                    "space_between_widgets": 300,
+                    "background_background": "classic",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "100",
+                      "right": "100",
+                      "bottom": "100",
+                      "left": "100",
+                      "isLinked": true
+                    },
+                    "margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "25.5",
+                      "isLinked": false
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "custom_css": "selector {\n    height: 73px;\n    width: 98.5px;\n}",
+                    "__globals__": {
+                      "background_color": "globals/colors?id=primary"
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "4841e390",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>03</p>",
+                        "align": "center",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Instrument Serif",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 35,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "px",
+                          "size": 38.5,
+                          "sizes": []
+                        },
+                        "_margin": {
+                          "unit": "px",
+                          "top": "15",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "_padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "_element_vertical_align": "center",
+                        "__globals__": {
+                          "text_color": "globals/colors?id=4ffd116"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "4b917885",
+              "elType": "section",
+              "settings": {
+                "content_width": {
+                  "unit": "px",
+                  "size": 1240,
+                  "sizes": []
+                },
+                "custom_height_inner": {
+                  "unit": "px",
+                  "size": 73,
+                  "sizes": []
+                },
+                "content_position": "top",
+                "structure": "30",
+                "margin": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": 0,
+                  "bottom": "0",
+                  "left": 0,
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "gap": "no",
+                "gap_columns_custom": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "custom_css": "selector.elementor-element-2d4ca31 > .elementor-container {\n    gap: 20px;\n}"
+              },
+              "elements": [
+                {
+                  "id": "dbb1f42",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null,
+                    "margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "60711d99",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Reframe negotiation as a professional competency essential to effective healthcare</p>",
+                        "align": "center",
+                        "text_color": "#1A466E",
+                        "__globals__": {
+                          "text_color": "globals/colors?id=primary",
+                          "typography_typography": "globals/typography?id=secondary"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "7496e0b1",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null,
+                    "margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "61d525",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Use the HEAR™ Framework to turn tension into trust—even in high-stakes settings</p>",
+                        "align": "center",
+                        "text_color": "#1A466E",
+                        "__globals__": {
+                          "text_color": "globals/colors?id=primary",
+                          "typography_typography": "globals/typography?id=secondary"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "61766207",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null,
+                    "margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "7a2eeac2",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Equip healthcare professionals to advocate strategically, collaborate across disciplines, and lead through complexity</p>",
+                        "align": "center",
+                        "text_color": "#1A466E",
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "_padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "__globals__": {
+                          "text_color": "globals/colors?id=primary",
+                          "typography_typography": "globals/typography?id=secondary"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "54768d40",
+              "elType": "section",
+              "settings": {
+                "content_width": {
+                  "unit": "px",
+                  "size": 1240,
+                  "sizes": []
+                },
+                "custom_height_inner": {
+                  "unit": "px",
+                  "size": 73,
+                  "sizes": []
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": 0,
+                  "bottom": "0",
+                  "left": 0,
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "gap": "no",
+                "gap_columns_custom": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "107d4aca",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 100,
+                    "_inline_size": null,
+                    "content_position": "center",
+                    "align": "center",
+                    "margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "2fc19842",
+                      "elType": "widget",
+                      "settings": {
+                        "text": "Learn More About HEAR™",
+                        "__globals__": {
+                          "background_color": "globals/colors?id=00fcc59",
+                          "typography_typography": "globals/typography?id=d3c2bd6"
+                        },
+                        "button_box_shadow_box_shadow_type": "yes",
+                        "button_box_shadow_box_shadow": {
+                          "horizontal": 0,
+                          "vertical": 10,
+                          "blur": 15,
+                          "spread": 0,
+                          "color": "rgba(115, 17.000000000000004, 82.00000000000011, 0.2)"
+                        },
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "100",
+                          "right": "100",
+                          "bottom": "100",
+                          "left": "100",
+                          "isLinked": true
+                        },
+                        "custom_css": "@media (min-width:1024px) {\n    selector .elementor-button {\n    width: 350px;\n}\n}",
+                        "background_color": "#731152",
+                        "_element_width": "auto"
+                      },
+                      "elements": [],
+                      "widgetType": "button"
+                    }
+                  ],
+                  "isInner": true
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ]
+}

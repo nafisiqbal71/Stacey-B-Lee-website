@@ -1,0 +1,8 @@
+{
+  "id": "2540",
+  "title": "Custom CSS",
+  "slug": "custom-css",
+  "content": "/* Home */   rn .btn-550 .elementor-button {rn    height: 50px;rn    width: 100%;rn    padding: 0;rn    display: flex;rn    justify-content: center;rn    align-items: center;rn    }rnrn@media (min-width:1024px) {rn    .btn-550 .elementor-button {rn    width: 100%;rn    height: 50px;rn    }rn}rnrn.pink-container .elementor-container {rn    justify-content: space-between;rn}rnrn@media (min-width: 1280px) {rn    .pinkpill-left {rn        min-width: 852px;rn    }rn}rnrn@media (min-width: 1280px) {rn     .pink-pill {rn        max-width: 309px !important;rn    }rn}rnrn@media (min-width:1024px) {rn    .main-button .elementor-button {rn        width: 350px;rn    }rn}rnrn@media (max-width:1023px) {rn    .main-button .elementor-button {rn        width: 100%;rn    }rn}rnrn.pink-pill .elementor-widget-wrap {rn    border-radius: 25px;    rn}rnrn.home-features-title .elementor-element-populated {rn    justify-content: space-between !important;rn    align-items: center;rn}rnrn@media (min-width: 768px) {rn    .icon-box {rn    width: 150px !important;rn    height: 150px !important;rn}rn}rnrn@media (max-width: 450px) {rn    .icon-box {rn    width: 80px;rn    height: 80px;rn}rn}rnrn@media (min-width: 1024px) {rn\t.icon-box-text {rn\twidth: 433px !important;rn    }rn}rnrn.icon-box-sec .elementor-container {rn    justify-content: space-between;rn}rn",
+  "parent": "0",
+  "type": "custom-css-js"
+}

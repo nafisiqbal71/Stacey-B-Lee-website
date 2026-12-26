@@ -1,0 +1,81 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+/* Home */   
+ .btn-550 .elementor-button {
+    height: 50px;
+    width: 100%;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+
+@media (min-width:1024px) {
+    .btn-550 .elementor-button {
+    width: 100%;
+    height: 50px;
+    }
+}
+
+.pink-container .elementor-container {
+    justify-content: space-between;
+}
+
+@media (min-width: 1280px) {
+    .pinkpill-left {
+        min-width: 852px;
+    }
+}
+
+@media (min-width: 1280px) {
+     .pink-pill {
+        max-width: 309px !important;
+    }
+}
+
+@media (min-width:1024px) {
+    .main-button .elementor-button {
+        width: 350px;
+    }
+}
+
+@media (max-width:1023px) {
+    .main-button .elementor-button {
+        width: 100%;
+    }
+}
+
+.pink-pill .elementor-widget-wrap {
+    border-radius: 25px;    
+}
+
+.home-features-title .elementor-element-populated {
+    justify-content: space-between !important;
+    align-items: center;
+}
+
+@media (min-width: 768px) {
+    .icon-box {
+    width: 150px !important;
+    height: 150px !important;
+}
+}
+
+@media (max-width: 450px) {
+    .icon-box {
+    width: 80px;
+    height: 80px;
+}
+}
+
+@media (min-width: 1024px) {
+	.icon-box-text {
+	width: 433px !important;
+    }
+}
+
+.icon-box-sec .elementor-container {
+    justify-content: space-between;
+}
+</style>
+<!-- end Simple Custom CSS and JS -->

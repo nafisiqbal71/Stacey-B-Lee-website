@@ -1,0 +1,322 @@
+{
+  "id": "281",
+  "title": "Tempn1",
+  "slug": "tempn1",
+  "content": "<img width=\"120\" height=\"121\" src=\"https://staceyblee.com/wp-content/uploads/2025/08/star-of-life.png\" alt=\"\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<h2>Institutional Training Programs</h2>\t\t<p>Build negotiation capacity across your team</p>\t\t\t\t\t\t\t\t\t\t\t\t\t<img width=\"120\" height=\"113\" src=\"https://staceyblee.com/wp-content/uploads/2025/08/suitcase-medical.png\" alt=\"\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<h2>Healthcare Consulting</h2>\t\t<p>Strategic guidance for critical negotiations.</p>",
+  "parent": "0",
+  "type": "elementor_library",
+  "_elementor_template_type": "section",
+  "_elementor_page_settings": "a:1:{s:10:\"hide_title\";s:3:\"yes\";}",
+  "_elementor_data": [
+    {
+      "id": "646989aa",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "structure": "40",
+        "border_border": "solid",
+        "border_width": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "1",
+          "left": "0",
+          "isLinked": false
+        },
+        "border_color": "#1A466E66",
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": 0,
+          "bottom": "0",
+          "left": 0,
+          "isLinked": false
+        },
+        "padding": {
+          "unit": "px",
+          "top": "30",
+          "right": "0",
+          "bottom": "30",
+          "left": "0",
+          "isLinked": false
+        },
+        "custom_css": "selector .elementor-container {\n    justify-content: space-between;\n}"
+      },
+      "elements": [
+        {
+          "id": "40202f79",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": null,
+            "content_position": "center",
+            "background_background": "classic",
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "2",
+              "right": "2",
+              "bottom": "2",
+              "left": "2",
+              "isLinked": true
+            },
+            "border_color": "#1A466E33",
+            "border_radius": {
+              "unit": "px",
+              "top": "24",
+              "right": "24",
+              "bottom": "24",
+              "left": "24",
+              "isLinked": true
+            },
+            "margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "custom_css": "selector {\n    width: 150px;\n    height: 150px;\n}",
+            "__globals__": {
+              "background_color": "globals/colors?id=4ffd116"
+            }
+          },
+          "elements": [
+            {
+              "id": "2321aff9",
+              "elType": "widget",
+              "settings": {
+                "image": {
+                  "url": "https://staceyblee.com/wp-content/uploads/2025/08/star-of-life.png",
+                  "id": 131,
+                  "size": "",
+                  "alt": "",
+                  "source": "library"
+                },
+                "width": {
+                  "unit": "px",
+                  "size": 60,
+                  "sizes": []
+                },
+                "width_tablet": {
+                  "unit": "px",
+                  "size": "",
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "px",
+                  "size": "",
+                  "sizes": []
+                },
+                "height": {
+                  "unit": "px",
+                  "size": 66,
+                  "sizes": []
+                }
+              },
+              "elements": [],
+              "widgetType": "image"
+            }
+          ],
+          "isInner": true
+        },
+        {
+          "id": "68358a21",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": null,
+            "space_between_widgets": 0,
+            "margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "-20",
+              "isLinked": false
+            },
+            "padding": {
+              "unit": "px",
+              "top": "40",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "custom_css": "selector {\n    width: 433px;\n}"
+          },
+          "elements": [
+            {
+              "id": "2248a887",
+              "elType": "widget",
+              "settings": {
+                "title": "Institutional Training Programs",
+                "__globals__": {
+                  "typography_typography": "globals/typography?id=secondary"
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "660aecbb",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Build negotiation capacity across your team</p>"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": true
+        },
+        {
+          "id": "1dc7a710",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": null,
+            "content_position": "center",
+            "background_background": "classic",
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "2",
+              "right": "2",
+              "bottom": "2",
+              "left": "2",
+              "isLinked": true
+            },
+            "border_color": "#1A466E33",
+            "border_radius": {
+              "unit": "px",
+              "top": "24",
+              "right": "24",
+              "bottom": "24",
+              "left": "24",
+              "isLinked": true
+            },
+            "margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "custom_css": "selector {\n    width: 150px;\n    height: 150px;\n}",
+            "__globals__": {
+              "background_color": "globals/colors?id=4ffd116"
+            }
+          },
+          "elements": [
+            {
+              "id": "129f9572",
+              "elType": "widget",
+              "settings": {
+                "image": {
+                  "url": "https://staceyblee.com/wp-content/uploads/2025/08/suitcase-medical.png",
+                  "id": 134,
+                  "size": "",
+                  "alt": "",
+                  "source": "library"
+                },
+                "width": {
+                  "unit": "px",
+                  "size": 60,
+                  "sizes": []
+                },
+                "width_tablet": {
+                  "unit": "px",
+                  "size": "",
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "px",
+                  "size": "",
+                  "sizes": []
+                },
+                "height": {
+                  "unit": "px",
+                  "size": 66,
+                  "sizes": []
+                }
+              },
+              "elements": [],
+              "widgetType": "image"
+            }
+          ],
+          "isInner": true
+        },
+        {
+          "id": "6b62abe7",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": null,
+            "space_between_widgets": 0,
+            "margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "-20",
+              "isLinked": false
+            },
+            "padding": {
+              "unit": "px",
+              "top": "40",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "custom_css": "selector {\n    width: 433px;\n}"
+          },
+          "elements": [
+            {
+              "id": "da59768",
+              "elType": "widget",
+              "settings": {
+                "title": "Healthcare Consulting",
+                "__globals__": {
+                  "typography_typography": "globals/typography?id=secondary"
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "2a2d6947",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Strategic guidance for critical negotiations.</p>"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": true
+        }
+      ],
+      "isInner": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "1645",
+  "title": "hello-elementor",
+  "slug": "hello-elementor-2",
+  "content": "@media (min-width: 768px) {n    .icon-box {n    width: 150px !important;n    height: 150px !important;n}n\t.icon-box-text {n    width: 433px !important;n}n}nn@media (max-width: 450px) {n    .icon-box {n    width: 80px;n    height: 80px;n}n}",
+  "parent": "0",
+  "type": "custom_css"
+}

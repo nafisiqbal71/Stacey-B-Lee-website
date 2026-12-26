@@ -1,0 +1,147 @@
+{
+  "id": "530",
+  "title": "Border shape",
+  "slug": "border-shape",
+  "content": "<img width=\"68\" height=\"33\" src=\"https://staceyblee.com/wp-content/uploads/2025/08/Polygon.svg\" alt=\"\" />",
+  "parent": "0",
+  "type": "elementor_library",
+  "_elementor_template_type": "section",
+  "_elementor_page_settings": "a:1:{s:10:\"hide_title\";s:3:\"yes\";}",
+  "_elementor_data": [
+    {
+      "id": "73dbf3cc",
+      "elType": "section",
+      "settings": {
+        "layout": "full_width",
+        "background_background": "classic",
+        "background_color": "#02010100",
+        "border_radius": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "24",
+          "left": "24",
+          "isLinked": false
+        },
+        "shape_divider_bottom_width": {
+          "unit": "custom",
+          "size": "78px",
+          "sizes": []
+        },
+        "shape_divider_bottom_width_widescreen": {
+          "unit": "custom",
+          "size": "",
+          "sizes": []
+        },
+        "shape_divider_bottom_width_laptop": {
+          "unit": "custom",
+          "size": "",
+          "sizes": []
+        },
+        "shape_divider_bottom_width_tablet": {
+          "unit": "custom",
+          "size": "",
+          "sizes": []
+        },
+        "shape_divider_bottom_width_mobile": {
+          "unit": "custom",
+          "size": "",
+          "sizes": []
+        },
+        "shape_divider_bottom_height": {
+          "unit": "px",
+          "size": 32,
+          "sizes": []
+        },
+        "shape_divider_bottom_negative": "yes",
+        "margin": {
+          "unit": "px",
+          "top": "-8",
+          "right": 0,
+          "bottom": "0",
+          "left": 0,
+          "isLinked": false
+        },
+        "margin_tablet": {
+          "unit": "px",
+          "top": "-8",
+          "right": 0,
+          "bottom": "-8",
+          "left": 0,
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_tablet": {
+          "unit": "px",
+          "top": "0",
+          "right": "30",
+          "bottom": "0",
+          "left": "30",
+          "isLinked": false
+        },
+        "shape_divider_bottom_above_content": "yes",
+        "margin_tablet_extra": {
+          "unit": "px",
+          "top": "",
+          "right": 0,
+          "bottom": "",
+          "left": 0,
+          "isLinked": true
+        },
+        "custom_css": ".elementor-20 .elementor-element.elementor-element-40965cd > .elementor-shape-bottom svg {\r\n    width: calc(78px + 1.3px);\r\n    height: 32px;\r\n    background: #F5F5F5;\r\n}\r\n\r\n"
+      },
+      "elements": [
+        {
+          "id": "2ed466cd",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null,
+            "margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "15347a33",
+              "elType": "widget",
+              "settings": {
+                "image": {
+                  "url": "https://staceyblee.com/wp-content/uploads/2025/08/Polygon.svg",
+                  "id": 240,
+                  "size": "",
+                  "alt": "",
+                  "source": "library"
+                }
+              },
+              "elements": [],
+              "widgetType": "image"
+            }
+          ],
+          "isInner": true
+        }
+      ],
+      "isInner": true
+    }
+  ]
+}

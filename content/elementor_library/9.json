@@ -1,0 +1,592 @@
+{
+  "id": "9",
+  "title": "Main Header",
+  "slug": "elementor-header-9",
+  "content": "<img width=\"102\" height=\"56\" src=\"https://staceyblee.com/wp-content/uploads/2025/07/Logo.svg\" alt=\"\" />\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"#\">n\t\t\t\t\t\t\t\t\tSchedule a Strategy Sessionn\t\t\t\t\t</a>n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a role=\"button\">n\t\t\t\t\t\t\t\t\tSchedule a Strategy Sessionn\t\t\t\t\t</a>",
+  "parent": "0",
+  "type": "elementor_library",
+  "_elementor_template_type": "header",
+  "_elementor_data": [
+    {
+      "id": "80ce023",
+      "elType": "section",
+      "settings": {
+        "content_width": {
+          "unit": "px",
+          "size": 1360,
+          "sizes": []
+        },
+        "gap": "no",
+        "custom_height": {
+          "unit": "px",
+          "size": 70,
+          "sizes": []
+        },
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": 0,
+          "bottom": "0",
+          "left": 0,
+          "isLinked": false
+        },
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "content_width_widescreen": {
+          "unit": "px",
+          "size": 1840,
+          "sizes": []
+        },
+        "sticky": "top",
+        "sticky_offset_widescreen": 0,
+        "sticky_effects_offset": 400,
+        "sticky_effects_offset_widescreen": 200,
+        "z_index": 999
+      },
+      "elements": [
+        {
+          "id": "4a742ab",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null,
+            "content_position": "center",
+            "space_between_widgets": 0,
+            "margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "5002a0e",
+              "elType": "section",
+              "settings": {
+                "layout": "full_width",
+                "content_width": {
+                  "unit": "px",
+                  "size": 1360,
+                  "sizes": []
+                },
+                "height_inner": "min-height",
+                "custom_height_inner": {
+                  "unit": "px",
+                  "size": 70,
+                  "sizes": []
+                },
+                "content_position": "middle",
+                "structure": "30",
+                "background_background": "classic",
+                "background_color": "#1A466E",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "12",
+                  "left": "12",
+                  "isLinked": false
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 10,
+                  "blur": 30,
+                  "spread": -10,
+                  "color": "rgba(25.999999999999986, 69.99999999999999, 110, 0.3)"
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": 0,
+                  "bottom": "0",
+                  "left": 0,
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "19",
+                  "bottom": "0",
+                  "left": "19",
+                  "isLinked": false
+                },
+                "border_radius_mobile": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding_tablet": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "16",
+                  "bottom": "0",
+                  "left": "16",
+                  "isLinked": false
+                },
+                "margin_tablet_extra": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": 0,
+                  "bottom": "0",
+                  "left": 0,
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "85ae629",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": 12,
+                    "align": "flex-start",
+                    "margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_inline_size_laptop": 12,
+                    "_inline_size_widescreen": 35,
+                    "_inline_size_mobile": 30,
+                    "_inline_size_tablet": 10
+                  },
+                  "elements": [
+                    {
+                      "id": "b4875f7",
+                      "elType": "widget",
+                      "settings": {
+                        "image": {
+                          "url": "https://staceyblee.com/wp-content/uploads/2025/07/Logo.svg",
+                          "id": 11,
+                          "size": "",
+                          "alt": "",
+                          "source": "library"
+                        },
+                        "align": "left",
+                        "width": {
+                          "unit": "px",
+                          "size": 100.49,
+                          "sizes": []
+                        },
+                        "width_tablet": {
+                          "unit": "px",
+                          "size": 70,
+                          "sizes": []
+                        },
+                        "width_mobile": {
+                          "unit": "px",
+                          "size": "",
+                          "sizes": []
+                        },
+                        "height": {
+                          "unit": "px",
+                          "size": 56,
+                          "sizes": []
+                        },
+                        "_element_width_laptop": "auto",
+                        "link_to": "custom",
+                        "__dynamic__": {
+                          "link": "[elementor-tag id=\"841acf1\" name=\"site-url\" settings=\"%7B%7D\"]"
+                        },
+                        "height_tablet": {
+                          "unit": "px",
+                          "size": 39,
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "image"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "00e5f9c",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": 66.5,
+                    "space_between_widgets": 0,
+                    "margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_inline_size_laptop": 66,
+                    "_inline_size_tablet": 62,
+                    "_inline_size_mobile": 70,
+                    "content_position_mobile": "center",
+                    "align_mobile": "flex-end",
+                    "custom_css": "@media (max-width: 819px) and (min-width: 768px) {\r\n    .elementor-9 .elementor-element.elementor-element-00e5f9c {\r\n        width: 64%;\r\n    }\r\n}"
+                  },
+                  "elements": [
+                    {
+                      "id": "773dba1",
+                      "elType": "widget",
+                      "settings": {
+                        "text": "Schedule a Strategy Session",
+                        "background_color": "#731152",
+                        "button_box_shadow_box_shadow_type": "yes",
+                        "button_box_shadow_box_shadow": {
+                          "horizontal": 0,
+                          "vertical": 10,
+                          "blur": 15,
+                          "spread": 0,
+                          "color": "rgba(115, 17.000000000000004, 82.00000000000011, 0.2)"
+                        },
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "2",
+                          "right": "2",
+                          "bottom": "2",
+                          "left": "2",
+                          "isLinked": true
+                        },
+                        "border_color": "#FFD5F1",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "100",
+                          "right": "100",
+                          "bottom": "100",
+                          "left": "100",
+                          "isLinked": true
+                        },
+                        "custom_css": "@media (min-width: 1024px) {\n    selector .elementor-button {\n    height: 50px;\n}\n}\n\n    selector .elementor-button {\n    display: flex;\n    align-items: center;\n    justify-content: center;\n}\n\n@media (max-width: 820px) {\n    selector .elementor-button {\n    width: 199px;\n}\n}\n\n@media (max-width: 500px) {\n    selector .elementor-button {\n    width: 178px;\n    height: 44px;\n}\n}\n\n\n\n\n\n",
+                        "__globals__": {
+                          "typography_typography": ""
+                        },
+                        "typography_typography": "custom",
+                        "typography_font_family": "Instrument Serif",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 22,
+                          "sizes": []
+                        },
+                        "typography_font_size_tablet_extra": {
+                          "unit": "px",
+                          "size": 16,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 16,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "text_padding_tablet": {
+                          "unit": "px",
+                          "top": "15",
+                          "right": "0",
+                          "bottom": "15",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "17",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "_element_width_mobile": "auto",
+                        "hide_widescreen": "hidden-widescreen",
+                        "hide_desktop": "hidden-desktop",
+                        "hide_laptop": "hidden-laptop",
+                        "hide_tablet_extra": "hidden-tablet_extra",
+                        "hide_tablet": "hidden-tablet"
+                      },
+                      "elements": [],
+                      "widgetType": "button"
+                    },
+                    {
+                      "id": "d89ada3",
+                      "elType": "widget",
+                      "settings": {
+                        "menu_name": "Menu",
+                        "menu": "main-menu",
+                        "color_menu_item": "#FFFFFF",
+                        "color_menu_item_hover": "#FFFFFF",
+                        "pointer_color_menu_item_hover": "#FFFFFF33",
+                        "pointer_color_menu_item_active": "#FFFFFF",
+                        "nav_menu_divider_color": "#FF0303",
+                        "pointer_width": {
+                          "unit": "px",
+                          "size": 4,
+                          "sizes": []
+                        },
+                        "padding_horizontal_menu_item": {
+                          "unit": "px",
+                          "size": 0,
+                          "sizes": []
+                        },
+                        "menu_space_between": {
+                          "unit": "px",
+                          "size": 20,
+                          "sizes": []
+                        },
+                        "_element_custom_width": {
+                          "unit": "%",
+                          "size": 96.092
+                        },
+                        "custom_css": "selector {\n    height: 70px;\n    justify-content: center;\n}\n\nselector .elementor-nav-menu li, .elementor-nav-menu ul {\n    height: 70px;\n}\n\n@media (min-width:768px){\n.elementor-9 .elementor-element.elementor-element-d89ada3 .elementor-nav-menu--main .elementor-item {\n    padding: 0 10px;\n}\n}\n\nselector .elementor-nav-menu--main .elementor-item:hover {\n    background: rgba(255, 255, 255, 0.10);\n}\n\nselector .elementor-item.elementor-item-active {\n    background: #0E3456;\n}\n\n@media (max-width: 500px) {\n    selector {\n    width: 18.859px;\n    height:100%;\n    margin-top: 8px;\n}\n}\n\n@media (max-width: 500px) {\n    .elementor-9 .elementor-element.elementor-element-d89ada3 .elementor-nav-menu--dropdown {\n        padding-bottom: 20px;\n        box-shadow: 0 10px 30px -10px rgba(26, 70, 110, 0.30);\n}\n}\n\n@media (max-width: 1024px) {\n    selector .elementor-nav-menu .elementor-item {\n        font-size: 16px;\n    }\n}\n\n\n\n\n\n\n\n\n",
+                        "__globals__": {
+                          "menu_typography_typography": "globals/typography?id=d3c2bd6",
+                          "toggle_color": "globals/colors?id=4ffd116",
+                          "color_dropdown_item": "globals/colors?id=4ffd116",
+                          "background_color_dropdown_item": "globals/colors?id=primary",
+                          "background_color_dropdown_item_hover": "globals/colors?id=primary"
+                        },
+                        "menu_space_between_laptop": {
+                          "unit": "px",
+                          "size": 10,
+                          "sizes": []
+                        },
+                        "_element_custom_width_laptop": {
+                          "unit": "px",
+                          "size": 470.828
+                        },
+                        "align_items": "end",
+                        "_margin_widescreen": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "15",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "_element_width_widescreen": "initial",
+                        "_element_custom_width_widescreen": {
+                          "unit": "px",
+                          "size": 852.938
+                        },
+                        "dropdown": "mobile",
+                        "_margin": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "15",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "full_width": "stretch",
+                        "dropdown_border_radius_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "24",
+                          "left": "24",
+                          "isLinked": false
+                        },
+                        "dropdown_top_distance_mobile": {
+                          "unit": "px",
+                          "size": 36,
+                          "sizes": []
+                        },
+                        "toggle_background_color": "#02010100",
+                        "toggle_size_mobile": {
+                          "unit": "px",
+                          "size": 18.9,
+                          "sizes": []
+                        },
+                        "_margin_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "10",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "_padding_mobile": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "_element_width_mobile": "auto",
+                        "_element_vertical_align_mobile": "center",
+                        "menu_space_between_tablet_extra": {
+                          "unit": "px",
+                          "size": 0,
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "nav-menu"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "c600fe4",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": 20.808,
+                    "border_border": "none",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "2",
+                      "right": "2",
+                      "bottom": "2",
+                      "left": "2",
+                      "isLinked": true
+                    },
+                    "border_color": "#E70000",
+                    "margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_inline_size_tablet_extra": 30,
+                    "_inline_size_tablet": 2,
+                    "hide_mobile": "hidden-mobile",
+                    "custom_css": "@media (min-width: 1024px) {\n    selector {\n        width: 300px !important;\n    }\n}\n"
+                  },
+                  "elements": [
+                    {
+                      "id": "c4a1528",
+                      "elType": "widget",
+                      "settings": {
+                        "text": "Schedule a Strategy Session",
+                        "background_color": "#731152",
+                        "button_box_shadow_box_shadow_type": "yes",
+                        "button_box_shadow_box_shadow": {
+                          "horizontal": 0,
+                          "vertical": 10,
+                          "blur": 15,
+                          "spread": 0,
+                          "color": "rgba(115, 17.000000000000004, 82.00000000000011, 0.2)"
+                        },
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "top": "2",
+                          "right": "2",
+                          "bottom": "2",
+                          "left": "2",
+                          "isLinked": true
+                        },
+                        "border_color": "#FFD5F1",
+                        "border_radius": {
+                          "unit": "px",
+                          "top": "100",
+                          "right": "100",
+                          "bottom": "100",
+                          "left": "100",
+                          "isLinked": true
+                        },
+                        "custom_css": "@media (min-width: 1024px) {\n    selector .elementor-button {\n    height: 50px;\n    width: 300px;\n}\n}\n\n    selector .elementor-button {\n    display: flex;\n    align-items: center;\n    justify-content: center;\n}\n\n@media (max-width: 820px) {\n    selector .elementor-button {\n    width: 100%;\n}\n}\n\nselector .elementor-button:hover {\n    background: linear-gradient(0deg, rgba(255, 213, 241, 0.20) 0%, rgba(255, 213, 241, 0.20) 100%), #731152;\n}\n",
+                        "__globals__": {
+                          "typography_typography": ""
+                        },
+                        "typography_typography": "custom",
+                        "typography_font_family": "Instrument Serif",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 22,
+                          "sizes": []
+                        },
+                        "typography_font_size_tablet_extra": {
+                          "unit": "px",
+                          "size": 16,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 22,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "text_padding_tablet": {
+                          "unit": "px",
+                          "top": "15",
+                          "right": "0",
+                          "bottom": "15",
+                          "left": "0",
+                          "isLinked": false
+                        },
+                        "__dynamic__": {
+                          "link": "[elementor-tag id=\"3ee9d0d\" name=\"internal-url\" settings=\"%7B%22type%22%3A%22post%22%2C%22post_id%22%3A%2226%22%7D\"]"
+                        },
+                        "_element_width": "initial",
+                        "_element_custom_width": {
+                          "unit": "px",
+                          "size": 300,
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "button"
+                    }
+                  ],
+                  "isInner": true
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ]
+}
